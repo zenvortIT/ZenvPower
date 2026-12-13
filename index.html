@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07110d">
+  <title>ZenvPower | ZENVORT Technologies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#">
+      <span class="brand-icon">Z</span>
+      <span>ZENV<span class="green">POWER</span></span>
+    </a>
+    <span class="company">ZENVORT Technologies</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">ZENVORT ENERGY TECHNOLOGY</div>
+      <h1>Контролюй свій<br><span class="green">графік світла.</span></h1>
+      <p class="intro">
+        Перевіряй інформацію про планові та аварійні
+        відключення електроенергії у своїй області.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Мій графік</h2>
+
+      <label for="region">Обери область</label>
+      <select id="region">
+        <option value="">Оберіть область</option>
+        <option>Вінницька</option>
+        <option>Волинська</option>
+        <option>Дніпропетровська</option>
+        <option>Донецька</option>
+        <option>Житомирська</option>
+        <option>Закарпатська</option>
+        <option>Запорізька</option>
+        <option>Івано-Франківська</option>
+        <option>Київська</option>
+        <option>Кіровоградська</option>
+        <option>Львівська</option>
+        <option>Миколаївська</option>
+        <option>Одеська</option>
+        <option>Полтавська</option>
+        <option>Рівненська</option>
+        <option>Сумська</option>
+        <option>Тернопільська</option>
+        <option>Харківська</option>
+        <option>Херсонська</option>
+        <option>Хмельницька</option>
+        <option>Черкаська</option>
+        <option>Чернівецька</option>
+        <option>Чернігівська</option>
+      </select>
+
+      <label for="queue">Обери свою чергу</label>
+      <select id="queue">
+        <option value="">Оберіть чергу</option>
+        <option>1.1</option>
+        <option>1.2</option>
+        <option>2.1</option>
+        <option>2.2</option>
+        <option>3.1</option>
+        <option>3.2</option>
+        <option>4.1</option>
+        <option>4.2</option>
+        <option>5.1</option>
+        <option>5.2</option>
+        <option>6.1</option>
+        <option>6.2</option>
+      </select>
+
+      <div class="day-buttons">
+        <button class="day-button active" data-day="today">Сьогодні</button>
+        <button class="day-button" data-day="tomorrow">Завтра</button>
+      </div>
+
+      <div class="schedule" id="schedule">
+        <div class="schedule-icon">⚡</div>
+        <h3>Графік ще не підключено</h3>
+        <p>
+          Обери область і чергу. Після підключення
+          офіційного джерела тут з'явиться актуальний графік.
+        </p>
+        <span class="status">Очікуємо офіційні дані</span>
+      </div>
+
+      <p class="notice">
+        Графіки можуть відрізнятися залежно від оператора
+        системи розподілу. Перелік черг також потрібно
+        перевіряти для кожної області.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <span>ZENVORT Technologies™</span>
+    <span>ZenvPower © 2026</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
