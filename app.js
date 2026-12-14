@@ -39,7 +39,6 @@ function showSchedule(data) {
     heading.textContent = `${data.region} область · ${data.queue}`;
 
     const description = document.createElement("p");
-
     description.textContent =
         "Джерело повернуло відповідь. Формат графіка ще потрібно налаштувати.";
 
@@ -95,11 +94,21 @@ async function updateSchedule() {
             `${API_URL}?${params.toString()}`
         );
 
-        const data = await response.json();
+        const responseText = await response.text();
+
+        let data;
+
+        try {
+            data = JSON.parse(responseText);
+        } catch {
+            throw new Error(
+                `Сервер повернув не JSON (HTTP ${response.status}). Перевірте Vercel Runtime Logs.`
+            );
+        }
 
         if (!response.ok) {
             throw new Error(
-                data.message || "Не вдалося отримати дані."
+                data.message || `Помилка сервера: ${response.status}`
             );
         }
 
